@@ -1,4 +1,4 @@
-**What is this mod?**
+## What is this mod?
 P4 Fog Restoration aims to restore the visuals of the original Persona 4 to Persona 4 Golden.
 
 **Wait... Persona 4 and Persona 4 Golden look different?**
