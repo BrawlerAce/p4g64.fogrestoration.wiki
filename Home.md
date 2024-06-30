@@ -1,1 +1,1 @@
-Welcome to the P4 Fog Restoration wiki! This contains information on how the mod was made, frequently asked questions, and how to contribute.
+Welcome to the P4 Fog Restoration wiki! This contains detailed comparisons of this mod to stock Persona 4 Golden, frequently asked questions, and how to contribute.
