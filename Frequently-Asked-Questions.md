@@ -78,7 +78,7 @@ Yes. Again, and even moreso with these, none of the differences are gamebreaking
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/heaven.png)
 * Heaven 1-3F: it wasn't possible to replicate the gradient seen on these floors due to a lack of available filters. I tried to go for something as close as possible.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/heaven_1f.png)
-* Magatsu Inaba culprit battle: the sky lacks the same color variety it did in P4 due to the different skybox used in P4G.
+* Magatsu Inaba culprit battle: the sky is currently more reddish due to the different skybox used in P4G (this will hopefully be fixed soon).
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/magatsu_inaba.png)
 * Ashihara Nakatsu: the lighting is slightly different due to differing texture and lighting effects.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/ashihara_nakatsu.png)
