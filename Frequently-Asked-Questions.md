@@ -71,12 +71,19 @@ The process of porting over fields and adjusting them for P4G isn't perfect, and
 Yes. Again, and even moreso with these, none of the differences are gamebreaking or bad to look at, but compromises had to be made. The majority of fields have some tiny differences so I only listed the more notable ones.
 
 * ??? (protagonist's dream): the fog looks slightly different, notably obscuring the protagonist much more. To be honest, I think it actually looks better in this mod than the original P4 haha, but it does deviate a bit either way.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/foggy_dream.png)
 * Secret Laboratory Shadow Naoto battle: the textures and lighting effects differ significantly from P4, and it wasn't possible to totally work around that.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/shadow_naoto.png)
 * Heaven all floors: the lighting effects deviate slightly from P4 due to P4G's differing lighting system.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/heaven.png)
 * Heaven 1-3F: it wasn't possible to replicate the gradient seen on these floors due to a lack of available filters. I tried to go for something as close as possible.
-* Magatsu Inaba Adachi battle: the sky lacks the same color variety it did in P4 due to the different skybox used in P4G.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/heaven_1f.png)
+* Magatsu Inaba culprit battle: the sky lacks the same color variety it did in P4 due to the different skybox used in P4G.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/magatsu_inaba.png)
 * Ashihara Nakatsu: the lighting is slightly different due to differing texture and lighting effects.
-* Yomotsu Hirasaka 9F, Izanami battle: the area has less contrast and slightly differing colors due to the significant lighting and background changes P4G made to this field.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/ashihara_nakatsu.png)
+* Yomotsu Hirasaka 9F, final boss battle: the area has less contrast and slightly differing colors due to the significant lighting and background changes P4G made to this field.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/yomotsu_hirasaka.png)
 
 ## What's the history behind this mod's development?
 Actually, this isn't even the first attempt to restore P4's visuals to P4G. It's like the third, really.
