@@ -24,6 +24,8 @@ If you'd like to go further and donate some money to me, you can donate to my Ko
 
 As for the other people who have helped out a lot, you can donate to them here too if you'd like:
 
+\n
+
 # Additional Questions
 
 ## Wait... Persona 4 and Persona 4 Golden look different?
