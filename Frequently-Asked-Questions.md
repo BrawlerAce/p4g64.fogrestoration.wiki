@@ -57,11 +57,15 @@ However, I don't see a reason why it can't be ported to other platforms, albeit 
 ## Are there any visual quirks worth noting?
 The process of porting over fields and adjusting them for P4G isn't perfect, and there are technical limitations that can in some cases cause the visuals to deviate slightly from P4. All the notable examples I can think of are listed below. None of these are gamebreaking or terrible to look at to be clear, they're just different in slightly different ways than what would be ideal.
 * Yukiko's Castle normal battle: the background mesh fades to black rather than to white, making the background fade cut off suddenly.
-![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/p4_vs_p4g.png)
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/yukiko_castle.png)
 * Marukyu Striptease all floors: the wall and door effects do not fade into the fog with distance, and thus are clearly visible if you have line of sight to them.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/marukyu_striptease.png)
 * Marukyu Striptease Shadow Rise battle: the lights on the floor are more dim in P4G, so a lighting compromise had to be made to make them appear to be on.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/shadow_rise.png)
 * Marukyu Striptease Shadow Teddie battle: the lights in the background are much more dim in P4G, and it wasn't possible to totally work around that.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/shadow_teddie.png)
 * Secret Laboratory all floors: certain lights do not fade into the fog with distance, and thus are clearly visible if you have line of sight to them.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/secret_laboratory.png)
 
 ## Are there any other visual differences worth noting?
 Yes. Again, and even moreso with these, none of the differences are gamebreaking or bad to look at, but compromises had to be made. The majority of fields have some tiny differences so I only listed the more notable ones.
