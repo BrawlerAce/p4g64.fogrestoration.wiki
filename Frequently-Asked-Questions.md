@@ -20,9 +20,11 @@ Yes. It will always be compatible with any mod unless someone else makes a mod e
 ## How can I support you?
 Honestly, the best way to support me is to spread the word regarding this mod. This is a passion project for me, and I've put so much time into it that I really just want it to be seen and used a lot.
 
-If you'd like to go further and donate some money to me, you can donate to my Ko-Fi here - just don't feel obligated to do so!
+If you'd like to go further and donate some money to me, you can donate to my Ko-Fi [here](https://ko-fi.com/acedefective) - just don't feel obligated to do so!
 
 As for the other people who have helped out a lot, you can donate to them here too if you'd like:
+* [AnimatedSwine](https://ko-fi.com/animatedswine)
+* [LoafGatr](https://ko-fi.com/loafgatr)
 
 # Additional Questions
 
