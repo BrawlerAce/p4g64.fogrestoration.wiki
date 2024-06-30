@@ -60,7 +60,7 @@ The process of porting over fields and adjusting them for P4G isn't perfect, and
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/yukiko_castle.png)
 * Marukyu Striptease all floors: the wall and door effects do not fade into the fog with distance, and thus are clearly visible if you have line of sight to them.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/marukyu_striptease.png)
-* Marukyu Striptease Shadow Rise battle: the lights on the floor are more dim in P4G, so a lighting compromise had to be made to make them appear to be on.
+* Marukyu Striptease Shadow Rise battle: the lights on the floor are more dim in P4G, so a lighting compromise had to be made; even then, they still appear much more dim.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/shadow_rise.png)
 * Marukyu Striptease Shadow Teddie battle: the lights in the background are much more dim in P4G, and it wasn't possible to totally work around that.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/shadow_teddie.png)
