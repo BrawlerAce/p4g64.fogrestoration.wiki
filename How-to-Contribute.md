@@ -153,10 +153,11 @@ Self explanatory; saves the ENVs to Persona 4 Golden\data\field\myfolder (see Se
 * After choosing a file to save to, select Yes to save the file. The resulting ENV can be copied into the P4 Fog Restoration files.
 
 ### Other, undocumented features
-As of 4 July 2024, the undocumented features fall under one of the following categories:
+The current undocumented features fall under one of the following categories:
 * Soft locks the game
 * Crashes the game
 * Doesn't save properly
+* Doesn't seem to do anything
 * Is not relevant or useful for this mod
 * Not understood at this time
 
