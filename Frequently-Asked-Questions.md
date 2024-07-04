@@ -26,7 +26,7 @@ As for the other people who have helped out a lot, you can donate to them here t
 * [AnimatedSwine](https://ko-fi.com/animatedswine)
 * [LoafGatr](https://ko-fi.com/loafgatr)
 
-# Additional Questions (some spoilers ahead!)
+# Additional Questions
 
 ## Wait... Persona 4 and Persona 4 Golden look different?
 Yes! The original Persona 4 has an overall less saturated look to it, but also is more stylized in many areas, especially the dungeons. In contrast, Persona 4 Golden goes for a much more vibrant, clear look overall. This is even more prevalent in the 2020 and 2023 multiplatform releases, as they increase the default contrast setting even further.
@@ -56,7 +56,7 @@ Short answer: Not by me.
 Long answer: My development is focused primarily on the Steam 64-bit release of Persona 4 Golden, as this is the most up to date release of the game with the most modding potential. I don't own P4G on any other platforms (including Xbox Game Pass), so I am both unfamiliar with how modding works for those other platforms and frankly uninterested in learning said platforms.
 However, I don't see a reason why it can't be ported to other platforms, albeit with some technical limitations that will slightly affect the visuals. If someone wants to port this mod over, they can as long as they ask permission and properly credit the team behind this mod.
 
-## Are there any visual quirks worth noting?
+## Are there any visual quirks worth noting? (spoiler warning)
 The process of porting over fields and adjusting them for P4G isn't perfect, and there are technical limitations that can in some cases cause the visuals to deviate slightly from P4. All the notable examples I can think of are listed below. None of these are gamebreaking or terrible to look at to be clear, they're just different in slightly different ways than what would be ideal.
 * Yukiko's Castle normal battle: the background mesh fades to black rather than to white, making the background fade cut off suddenly.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/yukiko_castle.png)
@@ -69,7 +69,7 @@ The process of porting over fields and adjusting them for P4G isn't perfect, and
 * Secret Laboratory all floors: certain lights do not fade into the fog with distance, and thus are clearly visible if you have line of sight to them.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/secret_laboratory.png)
 
-## Are there any other visual differences worth noting?
+## Are there any other visual differences worth noting? (spoiler warning)
 Yes. Again, and even moreso with these, none of the differences are gamebreaking or bad to look at, but compromises had to be made. The majority of fields have some tiny differences so I only listed the more notable ones.
 
 * ??? (protagonist's dream): the fog looks slightly different, notably obscuring the protagonist much more. To be honest, I think it actually looks better in this mod than the original P4 haha, but it does deviate a bit either way.
