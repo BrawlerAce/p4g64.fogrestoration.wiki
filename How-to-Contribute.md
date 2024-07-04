@@ -1,77 +1,140 @@
+# Basic Assumptions
+
 This guide assumes:
 * You have a basic understanding of how to make mods for P4G64
-* You have access to the P4 ENVs (stored in DATA/FIELD/PACK)
-* You have a way to easily access the required fields
-* Depending on the field, have the necessary saves or Custom Sub-Menu ([P4G](https://gamebanana.com/mods/470352), [P4](https://github.com/Amicitia/P4-PS2-Custom-Sub-Menu))
+* You have access to the Persona 4 PS2 ENVs (stored in DATA/FIELD/PACK)
+* You have a way to easily access the required fields (having the necessary saves, using Custom Sub-Menu for [P4G](https://gamebanana.com/mods/470352) or [P4](https://github.com/Amicitia/P4-PS2-Custom-Sub-Menu), etc.)
+* You have Persona 4 (PS2) on PCSX2. You can also use screenshots or videos as desired, but having the game itself open leads to the best results.
+* You have a controller for your PC.
 
-It’s always a good idea to back up your files before you follow the guide.
+# Setup
 
-Enable Print File Access in the configuration of CRI FileSystem V2 Hook.
-Download P4G Debug Menu from here https://github.com/AnimatedSwine37/p4g64.debugStuff, and enable it in Reloaded-II. This is the tool used to edit the ENV files.
-If the game crashes with a fatal error in the log, let AnimatedSniwe know
-Find the ID of a field ENV you want to edit. You can find this by checking the log when loading a field to see what archive is loaded.
-In the P4 Fog Restoration files, copy in the field ENV you want to edit from Persona 4.
-Boot up P4G and P4 PS2 on the same monitor, windowed. helps to have a larger and/or high res monitor
-Load the desired field in P4G and P4 PS2
-do whatever tweaks you need to do to the P4G ENV using debug menu to make it match P4 PS2 as closely as possible (this is why I wanted people with a good eye for detail)
- your tweaks will likely be to the filter, fog, BG, and field ambient lighting, both static and dynamic. you likely won't need to touch the player ambient lighting but it is an option if you need to
-In the directory where your Persona 4 Golden is set for your Reloaded II, create a folder named data and inside the data folder, create a folder named field, then inside the field folder, create a folder named myfolder
-This is where your env files will be saved.
-If these directories aren’t made your ENVs will not be saved!
-Save the ENV information.
-By following step 8, your ENVs will be saved on myfolder
-Replace the ENV in P4 Fog Restoration with your edited ENV.
-Reboot and make sure it loads in properly
+1. Enable Print File Access in the configuration of CRI FileSystem V2 Hook.
+2. Download and enable [P4G Debug Stuff](https://github.com/AnimatedSwine37/p4g64.debugStuff). NOTE: If the game crashes on boot with a fatal error in the log, let AnimatedSwine know!
+3. Navigate to your Persona 4 Golden folder, and inside this directory, create nested folders `data/field/myfolder`. This is where your edited ENV files will be saved.
+* If this directories isn’t made, your ENVs will not be saved!
+3. Find the ID of a field ENV you want to edit. You can find this by checking the log when loading a field to see what archive is loaded.
+The log folder can be accessed by going to Mod Loader Settings (the default window when opening Reloaded-II) and clicking on View Log Files.
+4. Find the corresponding field ENV(s) from Persona 4 and copy them into the P4 Fog Restoration Files.
+* Persona 4 ENVs are found within P00 archives inside `DATA/FIELD/PACK`.
+* The P4 Fog Restoration ENVs are stored inside `p4g64.fogrestoration\FEmulator\PAK\field\pack`.
+5. Open P4G and P4 on the same monitor, windowed. It helps to have a larger and/or high resolution monitor to more easily compare the differences.
+6. Load the field you want to edit in P4G and P4 PS2. Compare the two fields, and using the P4G debug menu, do whatever tweaks are necessary to make it match P4 PS2 as closely as possible. It helps to have a good eye for detail!
+* Sometimes, the fields will already match very closely without any edits. Sometimes though, especially with P4G's different textures, models, and lighting system, you may need to make some tweaks.
+* See the debug menu usage section below for more details on how to use debug menu.
+* The most common tweaks will likely be to the filter, fog and BG, and field ambient lighting (both static and dynamic). Player ambient lighting often does not need to be touched but is sometimes necessary.
+7. Scroll to the bottom of the debug menu and save the ENV. Follow the prompts and choose an appropriate minor ID (you can always change the file name later if needed!).
+* Even if you didn't make any major changes, I highly recommend saving anyways so the ENV is in a P4G format rather than a P4 format.
+8. Replace the desired ENV in P4 Fog Restoration with your edited ENV.
+9. Reboot and load in the edited field again to make sure everything looks right.
 
-Please ensure you document any findings. Information that has been gathered so far can be [found here]
+**If you find anything new, please make sure to document it!!** Post in the P4 Fog Restoration thread on the Persona Modding discord, leave a comment on the P4 Fog Restoration mod page, or message me directly!
 
-F4 to open debug menu (only press it once bc you can open multiple debug menus at once and it's annoying)
-navigate the debug menu by using the dpad, x to confirm, o to go back. use lstick to move the debug menu window around
-when adjusting values, 
-R1 multiplies the input step by 10
-L1 multiplies the input step by 100
-R1 + square multiplies the input step by 1,000
-L1 + square multiplies the input step by 10,000
-R1 + L1 + square multiplies the input step by 100,000
+# Debug Menu Usage
 
-now for settings
-filter ID allows you to choose between several overlays. ranges from 0-255 but some dont appear to do anything different (most do though)
-filter mode chooses how the filter is applied. the best i can describe them is 0 = multiplies, 1 = adds, 2 = subtracts. there is an option 3 but it's super fucky and i've never seen it used before so i just ignore it
-filter alpha is how transparent the filter is. 0-255
-fog true/false doesn't actually seem to do anything, funny enough
+_Note: this section documents most functional features of the debug menu, but does not document everything right now! Some features can crash your game so make sure to save your ENV work often so you don't lose everything if you accidentally crash the game!_
 
-within fog edit....
-fog true/false enables or disables fog.
-fog rgb changes the color of the fog
-bg rgb changes the color of the background if applicable. in some cases the skybox texture actually fucks with this but its easier to understand by testing with it. maybe you can write a better explanation
-camera near/far controls the closest and furthest the camera renders. i think. i'm not sure what the near value does to be honest but the far value certainly does what i describe. note that things look incorrect if camera near > camera far
-fog near/far is similar in concept. the lower fog near is, the more foggy it is at where the camera is located. the lower fog far is, the less distance there is before the fog starts. i know this isn't a good explanation but again it's easier to understand by testing with it
+## Opening the debug menu
 
-field ambient light
-the rgb values control the ambient lighting of the environment. this is pretty self explanatory.
-i don't know what alpha, radius, or preset angle do, but I just ignore them and it's fine
+To open the debug menu, press F4 once. (it is possible to open multiple debug menus simultaneously, and it's annoying to have multiple windows open, so be careful!)
 
-field directional light
-same as field ambient light controls wise
-this controls directional ambient lighting
-you can use rstick to change the direction of the directional lighting
-you cannot enter precise values for that unfortunately
+## Basic controls
 
-the same stuff applies to chara ambient and directional light. that just affects the characters instead. results on these may not show in real time, you might have to reboot the game with the new field to see the changes
-contrast goes from 0-2. this is self explanatory. i recommend leaving it untouched if possible, it's not necessary to edit it
-blur is the new setting i found, this is a simple color filter as far as i can tell but it's useful for increasing the overall light of the environment (or decreasing it, or tinting it, etc)
-disp true/false toggles it on or off. in my experience this can sometimes cause the game to hang as it cant find the texture to load for some reason. best option is to set DISP to true (if it's not already set) and if that works, you're good, if it hangs then try again after rebooting the game lol
-RGB controls the color
-alpha controls the transparency
+The following section will assume you have a DS4 controller. If not, you'll need to adapt these steps to your own controller.
 
-save menu
-saves to Persona 4 Golden\data\field\myfolder (the myfolder part is not a placeholder. I don't remember whether you have to manually create that directory but I think you might have to)
-choose a minor ID for the field, the major ID is locked in. this doesn't mean the major ID is necessarily correct, it looks at the field .arc being loaded but within that .arc the actual ENV major ID may occasionally differ (mostly relevant for dungeons)
-after choosing that, click yes to save the file. this is your ENV that you can copy to your mod
+* DPad: navigates through the menu
+* X: confirm
+* O: go back
+* Left stick: moves the active debug menu window around. Can be useful for getting a better view of certain parts of the screen.
 
-everything else in the debug menu
-soft locks the game
-crashes the games
-doesn't save properly
-is not relevant or useful
-i don't understand it
+When adjusting numerical values, the following modifiers exist:
+* Holding R1 multiplies the input step by 10
+* Holding L1 multiplies the input step by 100
+* Holding R1 + □ multiplies the input step by 1,000
+* Holding L1 + □ multiplies the input step by 10,000
+* Holding R1 + L1 + □ multiplies the input step by 100,000
+
+## Settings
+
+This section documents the different features of the debug menu as it relates to ENVs. Only relevant and functional features are documented at this time. I recommend testing for yourself to see exactly what each of these features do.
+
+### Filter ID (0 — 255)
+Choose between several overlays of various gradients and colors. A few IDs don't appear to do anything different.
+
+### Filter Mode (0 — 3)
+Chooses how the filter is applied. In image editing terms, they can roughly be described as:
+* 0: Multiplication
+* 1: Addition
+* 2: Subtraction
+
+There is a third filter mode, 3, but it is unclear what exactly this does, and it often breaks visuals. I've never seen any P4 or P4G field use it, so I recommend ignoring it.
+
+### Filter Alpha (0 — 255)
+How transparent the filter is.
+
+### Fog Edit
+Fog Edit holds the parameters for fog, camera, and background values. Note that the FOG variable in the parent menu doesn't actually do anything, it's all handled in Fog Edit.
+
+The following variables are held in Fog Edit:
+* FOG (TRUE/FALSE): enables or disables fog.
+* FOG R/G/B (0 — 255): sets the color of the fog using RGB values.
+* BG R/G/B (0 — 255): sets the color of the background using RGB values. If the field has an opaque sky texture, changing this likely won't result in any visual changes.
+* CAMERA FAR (-5000.00 — ???): controls how far the camera renders
+* CAMERA NEAR (-5000.00 — ???): unclear what this does. Can probably be ignored for the most part, but visuals will break if CAMERA NEAR > CAMERA FAR.
+* FOG FAR (-5000.00 — ???): controls how far away the fog starts to build up in the background
+* FOG NEAR (-5000.00 — ???): controls how far away the fog starts to build up in the foreground. Visuals will break if FOG NEAR > FOG FAR.
+
+### Ambient Light (Field)
+* Red/Green/Blue (0.00 — 1.00): sets the static ambient lighting color
+* Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
+* Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
+* PreSet Angle(RR) (20 — 75): unclear what this does. Can probably be ignored.
+
+### Directional Light (Field)
+* Red/Green/Blue (0.00 — 1.00): sets the directional ambient lighting color
+* Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
+* Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
+* PreSet Angle(RR) (20 — 75): unclear what this does. Can probably be ignored.
+* The right stick can be moved to change the angle of the directional light. This can be ignored most of the time.
+
+### Ambient Light (Chara)
+* Red/Green/Blue (0.00 — 1.00): sets the static ambient lighting color
+* Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
+* Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
+* PreSet Angle(RR) (20 — 75): unclear what this does. Can probably be ignored.
+* Note that in some fields, results may not show in real time. You will have to reboot the game with the edited field to see the changes.
+* In battle fields, the player ambient lighting changes will not save. In this case, a workaround is to load the battle field as a different field (ex: a dungeon floor), adjust there, save, and then load in this ENV as your desired battle field.
+
+### Directional Light (Chara)
+* Red/Green/Blue (0.00 — 1.00): sets the directional ambient lighting color
+* Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
+* Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
+* PreSet Angle(RR) (20 — 75): unclear what this does. Can probably be ignored.
+* The right stick can be moved to change the angle of the directional light. This can be ignored most of the time.
+* Note that in some fields, results may not show in real time. You will have to reboot the game with the edited field to see the changes.
+* In battle fields, the player ambient lighting changes will not save. In this case, a workaround is to load the battle field as a different field (ex: a dungeon floor), adjust there, save, and then load in this ENV as your desired battle field.
+
+### Contrast (0.00 — 2.00)
+Changes the contrast of the field. In 99% of cases, you won't need to touch this. By default, most P4 fields have a contrast of 1.00, while most P4G fields have a contrast of 1.05.
+
+### Blur
+Applies a basic color overlay. Not dissimilar to filter ID, but this is a solid color overlay and the RGBA values can be freely edited. This can be useful in certain fields for increasing the overall light of the environment (or decreasing it, or tinting it, etc.) beyond what the normal filter and ambient lighting settings can do.
+
+* DISP (TRUE/FALSE): enables/disables the blur overlay. Note that in some fields, enabling or disabling this will cause the game to hang or crash. It is highly advised to save your ENV before changing this setting in case of a crash! If you need to edit the blur setting but can't, a workaround is to load the desired field as a different field (ex: a dungeon floor), adjust there, save, and then load in this ENV as your desired field.
+* Color(Red/Green/Blue) (0 — 255): sets the color of the overlay using RGB values.
+* Color(Alpha) (0 — 255): sets the transparency of the blur overlay.
+
+### Save
+Self explanatory; saves the ENVs to Persona 4 Golden\data\field\myfolder (see Setup step 3 for reference).
+* You can change the minor ID of the saved ENV, but not the major ID. In some cases, the major ID in the save menu does not correspond with the actual file name, so make sure you are replacing the correct file!
+* After choosing a file to save to, select Yes to save the file. The resulting ENV can be copied into the P4 Fog Restoration files.
+
+### Other, undocumented features
+As of 4 July 2024, the undocumented features fall under one of the following categories:
+* Soft locks the game
+* Crashes the game
+* Doesn't save properly
+* Is not relevant or useful for this mod
+* Not understood at this time
+
+**If you find anything new, please make sure to document it!!** Post in the P4 Fog Restoration thread on the Persona Modding discord, leave a comment on the P4 Fog Restoration mod page, or message me directly!
