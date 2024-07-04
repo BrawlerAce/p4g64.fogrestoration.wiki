@@ -26,7 +26,7 @@ As for the other people who have helped out a lot, you can donate to them here t
 * [AnimatedSwine](https://ko-fi.com/animatedswine)
 * [LoafGatr](https://ko-fi.com/loafgatr)
 
-# Additional Questions
+# Additional Questions (some spoilers ahead!)
 
 ## Wait... Persona 4 and Persona 4 Golden look different?
 Yes! The original Persona 4 has an overall less saturated look to it, but also is more stylized in many areas, especially the dungeons. In contrast, Persona 4 Golden goes for a much more vibrant, clear look overall. This is even more prevalent in the 2020 and 2023 multiplatform releases, as they increase the default contrast setting even further.
