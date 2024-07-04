@@ -15,7 +15,7 @@ This guide assumes:
 3. Navigate to your Persona 4 Golden folder, and inside this directory, create nested folders `data/field/myfolder`. This is where your edited ENV files will be saved.
 
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/filePath.png)
-* If this directories isn’t made, your ENVs will not be saved!
+* If this directory isn’t made, your ENVs will not be saved!
 3. Find the ID of a field ENV you want to edit. You can find this by checking the log when loading a field to see what archive is loaded.
 The log folder can be accessed by going to Mod Loader Settings (the default window when opening Reloaded-II) and clicking on View Log Files.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/logLocation.png)
