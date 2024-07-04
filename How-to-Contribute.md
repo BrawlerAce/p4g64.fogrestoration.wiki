@@ -1,5 +1,8 @@
 As of writing this, I am working on this mod mostly alone. This mod is a massive undertaking, and since I have a full time job, it makes my free time to work on mods even more limited. So I've written all this up in hopes that maybe someone else will be willing to help out; even one more person helping could make this go so much faster.
 
+# How to help out
+If you are interested in helping, please let me know in the [P4 Fog Restoration](https://discord.com/channels/746211612981198989/1182897587838275614) in the [Persona Modding Discord server](https://discord.gg/naoto). This is where we've been collaborating on this mod, and I plan to continue using that thread until further notice.
+
 # Basic Assumptions
 
 This guide assumes:
