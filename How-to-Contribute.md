@@ -13,6 +13,7 @@ This guide assumes:
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/printFileAccess.png)
 2. Download and enable [P4G Debug Stuff](https://github.com/AnimatedSwine37/p4g64.debugStuff). NOTE: If the game crashes on boot with a fatal error in the log, let AnimatedSwine know!
 3. Navigate to your Persona 4 Golden folder, and inside this directory, create nested folders `data/field/myfolder`. This is where your edited ENV files will be saved.
+
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/filePath.png)
 * If this directories isn’t made, your ENVs will not be saved!
 3. Find the ID of a field ENV you want to edit. You can find this by checking the log when loading a field to see what archive is loaded.
