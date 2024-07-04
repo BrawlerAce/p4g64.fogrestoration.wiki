@@ -10,11 +10,14 @@ This guide assumes:
 # Setup
 
 1. Enable Print File Access in the configuration of CRI FileSystem V2 Hook.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/printFileAccess.png)
 2. Download and enable [P4G Debug Stuff](https://github.com/AnimatedSwine37/p4g64.debugStuff). NOTE: If the game crashes on boot with a fatal error in the log, let AnimatedSwine know!
 3. Navigate to your Persona 4 Golden folder, and inside this directory, create nested folders `data/field/myfolder`. This is where your edited ENV files will be saved.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/filePath.png)
 * If this directories isn’t made, your ENVs will not be saved!
 3. Find the ID of a field ENV you want to edit. You can find this by checking the log when loading a field to see what archive is loaded.
 The log folder can be accessed by going to Mod Loader Settings (the default window when opening Reloaded-II) and clicking on View Log Files.
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/logLocation.png)
 4. Find the corresponding field ENV(s) from Persona 4 and copy them into the P4 Fog Restoration Files.
 * Persona 4 ENVs are found within P00 archives inside `DATA/FIELD/PACK`.
 * The P4 Fog Restoration ENVs are stored inside `p4g64.fogrestoration\FEmulator\PAK\field\pack`.
@@ -37,6 +40,8 @@ _Note: this section documents most functional features of the debug menu, but do
 ## Opening the debug menu
 
 To open the debug menu, press F4 once. (it is possible to open multiple debug menus simultaneously, and it's annoying to have multiple windows open, so be careful!)
+
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/debugMain.png)
 
 ## Basic controls
 
@@ -75,7 +80,8 @@ How transparent the filter is.
 ### Fog Edit
 Fog Edit holds the parameters for fog, camera, and background values. Note that the FOG variable in the parent menu doesn't actually do anything, it's all handled in Fog Edit.
 
-The following variables are held in Fog Edit:
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/debugFog.png)
+
 * FOG (TRUE/FALSE): enables or disables fog.
 * FOG R/G/B (0 — 255): sets the color of the fog using RGB values.
 * BG R/G/B (0 — 255): sets the color of the background using RGB values. If the field has an opaque sky texture, changing this likely won't result in any visual changes.
@@ -85,12 +91,18 @@ The following variables are held in Fog Edit:
 * FOG NEAR (-5000.00 — ???): controls how far away the fog starts to build up in the foreground. Visuals will break if FOG NEAR > FOG FAR.
 
 ### Ambient Light (Field)
+
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/debugFieldStatic.png)
+
 * Red/Green/Blue (0.00 — 1.00): sets the static ambient lighting color
 * Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
 * Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
 * PreSet Angle(RR) (20 — 75): unclear what this does. Can probably be ignored.
 
 ### Directional Light (Field)
+
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/debugFieldDirectional.png)
+
 * Red/Green/Blue (0.00 — 1.00): sets the directional ambient lighting color
 * Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
 * Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
@@ -98,6 +110,9 @@ The following variables are held in Fog Edit:
 * The right stick can be moved to change the angle of the directional light. This can be ignored most of the time.
 
 ### Ambient Light (Chara)
+
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/debugCharaStatic.png)
+
 * Red/Green/Blue (0.00 — 1.00): sets the static ambient lighting color
 * Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
 * Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
@@ -106,6 +121,9 @@ The following variables are held in Fog Edit:
 * In battle fields, the player ambient lighting changes will not save. In this case, a workaround is to load the battle field as a different field (ex: a dungeon floor), adjust there, save, and then load in this ENV as your desired battle field.
 
 ### Directional Light (Chara)
+
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/debugCharaDirectional.png)
+
 * Red/Green/Blue (0.00 — 1.00): sets the directional ambient lighting color
 * Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
 * Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
@@ -119,6 +137,8 @@ Changes the contrast of the field. In 99% of cases, you won't need to touch this
 
 ### Blur
 Applies a basic color overlay. Not dissimilar to filter ID, but this is a solid color overlay and the RGBA values can be freely edited. This can be useful in certain fields for increasing the overall light of the environment (or decreasing it, or tinting it, etc.) beyond what the normal filter and ambient lighting settings can do.
+
+![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/debugBlur.png)
 
 * DISP (TRUE/FALSE): enables/disables the blur overlay. Note that in some fields, enabling or disabling this will cause the game to hang or crash. It is highly advised to save your ENV before changing this setting in case of a crash! If you need to edit the blur setting but can't, a workaround is to load the desired field as a different field (ex: a dungeon floor), adjust there, save, and then load in this ENV as your desired field.
 * Color(Red/Green/Blue) (0 — 255): sets the color of the overlay using RGB values.
