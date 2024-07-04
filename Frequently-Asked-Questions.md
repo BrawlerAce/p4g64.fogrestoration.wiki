@@ -33,7 +33,7 @@ Yes! The original Persona 4 has an overall less saturated look to it, but also i
 
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/p4_vs_p4g.png)
 
-(note that in this above image, the "Vita" screenshot is actually just the PC version with the contrast set to 2, so texture work is slightly different)
+(note that in this above image, the "Vita" screenshot is actually just the PC version with the contrast set to 2, as I don't have P4G on Vita and can't be bothered to emulate it when P4G PC exists)
 
 Ever since I first saw comparisons of the two, I've felt that P4 has a far superior atmosphere to P4G; it just looks so much better and the vibes just feel like they match Persona 4's setting more.
 
