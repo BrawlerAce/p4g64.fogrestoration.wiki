@@ -1,3 +1,5 @@
+As of writing this, I am working on this mod mostly alone. This mod is a massive undertaking, and since I have a full time job, it makes my free time to work on mods even more limited. So I've written all this up in hopes that maybe someone else will be willing to help out; even one more person helping could make this go so much faster.
+
 # Basic Assumptions
 
 This guide assumes:
