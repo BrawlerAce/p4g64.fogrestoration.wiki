@@ -5,11 +5,9 @@
 ![??? (1)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/dungeons/Unknown/First_Dungeon_0.4.0.7.png)
 ![??? (2)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/dungeons/Unknown/First_Dungeon_0.4.0.7(1).png)
 
-### First Battle
+### Twisted Shopping District
 ![Yu and Yosuke in the TV world version of the Shopping District](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/dungeons/Unknown/Entering_The_TV_World(2)_0.4.0.7.png)
 ![First Battle](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/dungeons/Firstbattle/First_Battle_0.4.0.7.png)
-
-### Konishi Liquors
 ![Konishi Liquors](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/dungeons/KonishiLiquors/KonishiLiquors(0)_0.4.0.7.png)
 ![Shadow Yosuke Fight](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/dungeons/KonishiLiquors/Shadow_Yosuke_Fight_0.4.0.7.png)
 
