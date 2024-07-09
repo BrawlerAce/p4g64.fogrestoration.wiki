@@ -52,7 +52,7 @@
 ![Margaret Battle](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/Heaven/Margaret_Fight(1)_0.4.0.7.png)
 
 ### Magatsu Inaba
-![Magatsu Inaba Boss entrance](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/MagatsuInaba/Magatsu_Inaba(0)_0.4.0.7.png)
+![Magatsu Inaba Boss entrance](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/MagatsuInaba/Magsatu_Inaba(0)_0.4.0.7.png)
 ![Magatsu Inaba Fight](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/MagatsuInaba/Magatsu_Inaba(1)_0.4.0.7.png)
 ![Adachi Confrontation](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/MagatsuInaba/Magatsu_Inaba(3)_0.4.0.7.png)
 ![Adachi Fight](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/MagatsuInaba/Magatsu_Inaba(4)_0.4.0.7.png)
