@@ -1,7 +1,7 @@
 ## TV World Locations
 ![](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/Misc/Entrance.png)
 ![](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/Misc/Entering_The_TV_For_First_Time_0.4.07.png)
-![The velvet room](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/Misc/Velvet_Room_0.4.0.7_1.7.5.png)
+![The velvet room](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/Misc/Velvet_Room_0.4.0.7.png)
 
 ## ???
 ![??? (1)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/FoggyDream/First_Dungeon_0.4.0.7.png)
