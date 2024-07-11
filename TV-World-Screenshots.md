@@ -1,3 +1,5 @@
+If you'd like to directly compare the changes between P4G and P4 Fog Restoration, check out [this site](https://p4fogmod.maxineis.gay/)!
+
 ## TV World Locations
 ![](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/Misc/Entrance.png)
 ![](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/Misc/Entering_The_TV_For_First_Time_0.4.07.png)
