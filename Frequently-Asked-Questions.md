@@ -4,7 +4,7 @@
 P4 Fog Restoration aims to restore the visuals of the original Persona 4 to Persona 4 Golden.
 
 ## How does this mod work?
-This mod primarily edits the environment files present in P4G. These files control several parameters, such as fog, lighting, visual filters, and more. Much of this mod is possible simply by adjusting several numbers and values, which cuts down on file size and generally makes this mod very stable. **To clear up a common misconception, this also means that this mod does not actually restore anything from P4 that was missing in P4G.**
+This mod primarily edits the environment files present in P4G. These files control several parameters, such as fog, lighting, visual filters, and more. Much of this mod is possible simply by adjusting several numbers and values, which cuts down on file size and generally makes this mod very stable. **To clear up a common misconception, this also means that this mod does not actually restore any extra visual effects from P4 that were missing in P4G, just the visual aesthetic.**
 
 ## What does this mod currently change?
 My current focus has been on the TV World. To that end, all dungeons from the original P4 have had their visuals changed, as have several key areas in the TV World itself (like the entrance and the Velvet Room).
