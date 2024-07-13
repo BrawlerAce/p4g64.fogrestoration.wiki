@@ -4,7 +4,7 @@
 P4 Fog Restoration aims to restore the visuals of the original Persona 4 to Persona 4 Golden.
 
 ## How does this mod work?
-This mod primarily edits the environment files present in P4G. These files control several parameters, such as fog, lighting, visual filters, and more. Much of this mod is possible simply by adjusting several numbers and values, which cuts down on file size and generally makes this mod very stable.
+This mod primarily edits the environment files present in P4G. These files control several parameters, such as fog, lighting, visual filters, and more. Much of this mod is possible simply by adjusting several numbers and values, which cuts down on file size and generally makes this mod very stable. **To clear up a common misconception, this also means that this mod does not actually restore anything from P4 that was missing in P4G.**
 
 ## What does this mod currently change?
 My current focus has been on the TV World. To that end, all dungeons from the original P4 have had their visuals changed, as have several key areas in the TV World itself (like the entrance and the Velvet Room).
@@ -33,16 +33,14 @@ Yes! The original Persona 4 has an overall less saturated look to it, but also i
 
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/p4_vs_p4g.png)
 
-(note that in this above image, the "Vita" screenshot is actually just the PC version with the contrast set to 2, as I don't have P4G on Vita and can't be bothered to emulate it when P4G PC exists)
-
-Ever since I first saw comparisons of the two, I've felt that P4 has a far superior atmosphere to P4G; it just looks so much better and the vibes just feel like they match Persona 4's setting more.
+While I like the way Persona 4 Golden looks, ever since I first saw comparisons of the two, I've felt that P4's atmosphere looks nicer than P4G; it just looks more visually appealing and the vibes just feel like they match Persona 4's setting more.
 
 ## But why do Persona 4 and Persona 4 Golden look so different?
 This is a question with no official answer from ATLUS themselves, but there has been quite a bit of speculation on it over the years. A lot of people will point out that the PS2 and the Renderware engine enabled transparency effects that weren't possible on Vita or P4G's proprietary engine, but I don't think that's the full story, seeing how far it's possible to get as is. Having worked on this mod and seeing what is and isn't possible with P4G, I can personally point to a few potential reasons why P4G didn't just try to emulate P4's visuals.
 
 * Intentional changes to reflect P4G's brighter tone. Said tone is evident as early as the new opening movie, which is much more vibrant and happy than the original. The environments also look more crisp to look at, for lack of a better term, with the higher contrast and colors really popping out compared to P4's more dull look.
 * P4G originally releasing on the Vita. Higher contrast was likely desirable for a portable platform with a small screen like the Vita, and its OLED screen was a highlight that I'm guessing ATLUS wanted to take advantage of for P4G.
-* Visual limitations due to the engine change. The lighting effects in particular look worse with the proprietary P4G engine than with Renderware. Again, I don't think this is the whole story, but it explains some smaller visual differences and downgrades.
+* Visual limitations due to the engine change. The lighting effects in particular do look a little worse with the proprietary P4G engine than with Renderware. Now I don't think this is the whole story, but it explains some smaller visual differences and downgrades.
 
 Again, this is all speculation. None of this is an official answer, and it's likely we'll never truly know the answer(s) to this question unfortunately.
 
@@ -51,10 +49,13 @@ No. In some cases like the textures, it's just too much work to get them convert
 
 The only exception is skyboxes; P4 has several unique skyboxes while P4G only has only a few. I plan to add some new skyboxes from P4 to make the P4G fields more visually accurate.
 
+## Is this mod compatible with other platforms like Vita, Switch, etc?
+As far as I know, yes. Modder [Dexxtrip](https://gamebanana.com/members/2225195) was able to easily get this mod working on a PS Vita.
+
 ## Will this mod be released on (insert platform here)?
 Short answer: Not by me.
-Long answer: My development is focused primarily on the Steam 64-bit release of Persona 4 Golden, as this is the most up to date release of the game with the most modding potential. I don't own P4G on any other platforms (including Xbox Game Pass), so I am both unfamiliar with how modding works for those other platforms and frankly uninterested in learning said platforms.
-However, I don't see a reason why it can't be ported to other platforms, albeit with some technical limitations that will slightly affect the visuals. If someone wants to port this mod over, they can as long as they ask permission and properly credit the team behind this mod.
+Long answer: My development is focused primarily on the Steam 64-bit release of Persona 4 Golden, as this is the most up to date release of the game with the most modding potential. I don't own P4G on any other platforms, so I am both unfamiliar with how modding works for those other platforms and frankly uninterested in learning said platforms.
+However, there's no reason it can't be ported to other platforms, albeit with some technical limitations in the future that will slightly affect some of the visuals. If someone wants to port this mod over, they can as long as they ask for permission and properly credit the team behind this mod.
 
 ## Are there any visual quirks worth noting? (spoiler warning)
 The process of porting over fields and adjusting them for P4G isn't perfect, and there are technical limitations that can in some cases cause the visuals to deviate slightly from P4. All the notable examples I can think of are listed below. None of these are gamebreaking or terrible to look at to be clear, they're just different in slightly different ways than what would be ideal.
