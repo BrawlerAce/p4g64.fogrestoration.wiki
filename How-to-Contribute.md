@@ -17,7 +17,7 @@ This guide assumes:
 1. Enable Print File Access in the configuration of CRI FileSystem V2 Hook.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/printFileAccess.png)
 2. Download and enable [P4G Debug Stuff](https://github.com/AnimatedSwine37/p4g64.debugStuff). NOTE: If the game crashes on boot with a fatal error in the log, let AnimatedSwine know!
-3. Navigate to your Persona 4 Golden folder, and inside this directory, create nested folders `data/field/myfolder`. This is where your edited ENV files will be saved.
+3. Navigate to your Persona 4 Golden folder, and inside this directory, create nested folders `field/env`. This is where your edited ENV files will be saved.
 
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/filePath.png)
 * If this directory isn’t made, your ENVs will not be saved!
@@ -42,6 +42,8 @@ The log folder can be accessed by going to Mod Loader Settings (the default wind
 # Debug Menu Usage
 
 _Note: this section documents most functional features of the debug menu, but does not document everything right now! Some features can crash your game so make sure to save your ENV work often so you don't lose everything if you accidentally crash the game!_
+
+_Note: Some debug menu screenshots may differ depending on the version used, but this doesn't change how the debug menu actually works._
 
 ## Opening the debug menu
 
@@ -151,12 +153,16 @@ Applies a basic color overlay. Not dissimilar to filter ID, but this is a solid 
 * Color(Alpha) (0 — 255): sets the transparency of the blur overlay.
 
 ### Save
-Self explanatory; saves the ENVs to Persona 4 Golden\data\field\myfolder (see Setup step 3 for reference).
+Self explanatory; saves the ENVs to Persona 4 Golden\field\env (see Setup step 3 for reference).
 * You can change the minor ID of the saved ENV, but not the major ID. In some cases, the major ID in the save menu does not correspond with the actual file name, so make sure you are replacing the correct file!
 * After choosing a file to save to, select Yes to save the file. The resulting ENV can be copied into the P4 Fog Restoration files.
 
+### Load
+Self explanatory; loads the ENVs from Persona 4 Golden\field\env (see Setup step 3 for reference).
+* Try not to load a file that doesn't exist.
+
 ### Other, undocumented features
-The current undocumented features fall under one of the following categories:
+The current undocumented features that were not listed fall under one of the following categories:
 * Soft locks the game
 * Crashes the game
 * Doesn't save properly
