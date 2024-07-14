@@ -16,7 +16,7 @@ This guide assumes:
 
 1. Enable Print File Access in the configuration of CRI FileSystem V2 Hook.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/printFileAccess.png)
-2. Download and enable [P4G Debug Stuff](https://github.com/AnimatedSwine37/p4g64.debugStuff). NOTE: If the game crashes on boot with a fatal error in the log, let AnimatedSwine know!
+2. Download and enable [P4G Debug Stuff](https://github.com/AnimatedSwine37/p4g64.debugStuff). NOTE: If the game crashes on boot _repeatedly_ with a fatal error in the log, let AnimatedSwine know!
 3. Navigate to your Persona 4 Golden folder, and inside this directory, create nested folders `field/env`. This is where your edited ENV files will be saved.
 
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/filePath.png)
