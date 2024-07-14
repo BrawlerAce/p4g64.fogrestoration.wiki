@@ -50,7 +50,7 @@ No. In some cases like the textures, it's just too much work to get them convert
 The only exception is skyboxes; P4 has several unique skyboxes while P4G only has only a few. I plan to add some new skyboxes from P4 to make the P4G fields more visually accurate.
 
 ## Is this mod compatible with other platforms like Vita, Switch, etc?
-As far as I know, yes. Modder [Dexxtrip](https://gamebanana.com/members/2225195) was able to easily get this mod working on a PS Vita.
+As far as I know, yes. Modder [Dexxtrip](https://gamebanana.com/members/2225195) was able to get this mod working on a PS Vita without any issues.
 
 ## Will this mod be released on (insert platform here)?
 Short answer: Not by me.
