@@ -10,7 +10,7 @@ This mod primarily edits the environment files present in P4G. These files contr
 My current focus has been on the TV World. To that end, all dungeons from the original P4 have had their visuals changed, as have several key areas in the TV World itself (like the entrance and the Velvet Room).
 
 ## What's planned in the future for this mod?
-The ultimate goal of this mod is to fully restore the original P4 visuals for all fields, leaving not a single field present in the original P4 with its stock P4G look.
+The ultimate goal of this mod is to fully restore the original P4 visuals for all fields, leaving not a single field present in the original P4 with its stock P4G look. This includes the Inaba overworld, which is not edited in this mod as of the initial release.
 
 P4G exclusive fields are a little harder. Obviously, they weren't in the original P4, so there's no reference to work with for those. There's also... actually a lot of those fields. With those, my plan is to try to adapt them as best as I can to fit in with the general look of the original P4. These are however lower priority fields.
 
