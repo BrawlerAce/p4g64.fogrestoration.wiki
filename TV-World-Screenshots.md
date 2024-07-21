@@ -44,7 +44,7 @@ If you'd like to directly compare the changes between P4G and P4 Fog Restoration
 ![Secret Laboratory Combat (0)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/SecretLaboratory/Secret_Laboratory_Combat(0)_0.4.0.7.png)
 ![](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/SecretLaboratory/Secret_Laboratory_Combat(3)_0.4.0.7.png)
 ![](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/SecretLaboratory/Secret_Laboratory_Combat(4)_0.4.0.7.png)
-![](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/SecretLaboratory/shadow_naoto.png)
+![](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/SecretLaboratory/Shadow_Naoto(1)_0.4.0.7.png)
 
 ## Heaven (spoilers!)
 ![Heaven Introduction](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/tvworld/Heaven/Heaven(0)_0.4.0.7.png)
