@@ -88,6 +88,9 @@ Yes. Again, and even moreso with these, none of the differences are gamebreaking
 * Yomotsu Hirasaka 9F, final boss battle: the area has less contrast and slightly differing colors due to the significant lighting and background changes P4G made to this field.
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/yomotsu_hirasaka.png)
 
+## What's with the weird artifacts in some dungeons like Yukiko's Castle?
+That's actually an issue with the base game, it seems like the "blocks" of some dungeons don't line up perfectly. It's just more visible with some dungeons due to the fog changes. It is much less noticeable if you increase your rendering scale and resolution, though!
+
 ## What's the history behind this mod's development?
 Actually, this isn't even the first attempt to restore P4's visuals to P4G. It's like the third, really.
 
