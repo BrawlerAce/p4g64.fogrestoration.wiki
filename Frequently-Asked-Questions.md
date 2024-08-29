@@ -15,7 +15,7 @@ The ultimate goal of this mod is to fully restore the original P4 visuals for al
 P4G exclusive fields are a little harder. Obviously, they weren't in the original P4, so there's no reference to work with for those. There's also... actually a lot of those fields. With those, my plan is to try to adapt them as best as I can to fit in with the general look of the original P4. These are however lower priority fields.
 
 ## Is this mod compatible with other P4G mods?
-Yes. It will always be compatible with any mod unless someone else makes a mod editing the ENVs or otherwise manages to really get into the weeds of messing with low level P4G stuff, which I doubt will ever happen.
+Yes. Please reference [this section](https://gamebanana.com/wips/86080#H1_5) of the GameBanana mod page.
 
 ## How can I support you?
 Honestly, the best way to support me is to spread the word regarding this mod. This is a passion project for me, and I've put so much time into it that I really just want it to be seen and used a lot.
