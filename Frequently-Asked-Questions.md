@@ -57,7 +57,7 @@ Short answer: Not by me.
 Long answer: My development is focused primarily on the Steam 64-bit release of Persona 4 Golden, as this is the most up to date release of the game with the most modding potential. I don't own P4G on any other platforms, so I am both unfamiliar with how modding works for those other platforms and frankly uninterested in learning said platforms.
 However, there's no reason it can't be ported to other platforms, albeit with some technical limitations in the future that will slightly affect some of the visuals. If someone wants to port this mod over, they can as long as they ask for permission and properly credit the team behind this mod.
 
-This mod has currently been ported to [PS Vita](https://gamebanana.com/mods/538512) by Dexxtrip.
+This mod has currently been ported to [Persona 4 Golden (Vita)](https://gamebanana.com/mods/538512) by Dexxtrip.
 
 ## Are there any visual quirks worth noting? (spoiler warning)
 The process of porting over fields and adjusting them for P4G isn't perfect, and there are technical limitations that can in some cases cause the visuals to deviate slightly from P4. All the notable examples I can think of are listed below. None of these are gamebreaking or terrible to look at to be clear, they're just different in slightly different ways than what would be ideal.
