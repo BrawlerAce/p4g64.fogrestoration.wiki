@@ -55,7 +55,7 @@ As far as I know, yes. Modder [Dexxtrip](https://gamebanana.com/members/2225195)
 ## Will this mod be released on (insert platform here)?
 Short answer: Not by me.
 Long answer: My development is focused primarily on the Steam 64-bit release of Persona 4 Golden, as this is the most up to date release of the game with the most modding potential. I don't own P4G on any other platforms, so I am both unfamiliar with how modding works for those other platforms and frankly uninterested in learning said platforms.
-However, there's no reason it can't be ported to other platforms, albeit with some technical limitations in the future that will slightly affect some of the visuals. If someone wants to port this mod over, they can as long as they ask for permission and properly credit the team behind this mod.
+However, there's no reason it can't be ported to other platforms, albeit with some technical limitations in the future that will slightly affect some of the visuals. If someone wants to port this mod over, they can as long as they follow the terms of the mod license ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)).
 
 This mod has currently been ported to [Persona 4 Golden (Vita)](https://gamebanana.com/mods/538512) by Dexxtrip.
 
