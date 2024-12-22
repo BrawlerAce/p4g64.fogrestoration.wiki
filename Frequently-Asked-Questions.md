@@ -124,3 +124,5 @@ The discovery of the debug menu led to what I consider the third (and current) a
 * LoafGatr, for extensive testing, troubleshooting, and putting together some really nice videos and other visuals for this mod
 * pizza_for_free, for sparking this current effort and the help in understanding the controls of the debug menu
 * rudiger, for the efforts on the first attempt, testing, and helpful feedback
+
+The current efforts of this mod have expanded beyond just basic usage of the debug menu to include texture changes and even a few field model changes, such as the return of power lines to the school zone area. This even pushes a lot of P4G's limits, and to this end, code has been written to either replicate P4 PS2 functionality or work around new additions in P4G. This mainly includes custom, per ENV skyboxes, but also includes custom ENV loading functions; these are developed by AnimatedSwine and will be released as separate mods for mod makers.
