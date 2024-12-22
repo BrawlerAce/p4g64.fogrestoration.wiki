@@ -43,7 +43,7 @@ The log folder can be accessed by going to Mod Loader Settings (the default wind
 
 _Note: this section documents most functional features of the debug menu, but does not document everything right now! Some features can crash your game so make sure to save your ENV work often so you don't lose everything if you accidentally crash the game!_
 
-_Note: Some debug menu screenshots may differ depending on the version used, but this doesn't change how the debug menu actually works._
+_Note: Some debug menu screenshots may have a slightly different layout depending on the version used, but this doesn't change how the debug menu actually works._
 
 ## Opening the debug menu
 
@@ -53,7 +53,7 @@ To open the debug menu, press F4 once. (it is possible to open multiple debug me
 
 ## Basic controls
 
-The following section will assume you have a DS4 controller. If not, you'll need to adapt these steps to your own controller.
+The following section will assume you have a DS4/5 controller. If not, you'll need to adapt these steps to your own controller.
 
 * DPad: navigates through the menu
 * X: confirm
@@ -72,7 +72,7 @@ When adjusting numerical values, the following modifiers exist:
 This section documents the different features of the debug menu as it relates to ENVs. Only relevant and functional features are documented at this time. I recommend testing for yourself to see exactly what each of these features do.
 
 ### Filter ID (0 — 255)
-Choose between several overlays of various gradients and colors. A few IDs don't appear to do anything different.
+Choose between several overlays of various gradients and colors. A few IDs don't appear to do anything different; they may have been in P4 but cut from P4G, with their entries still being present regardless.
 
 ### Filter Mode (0 — 3)
 Chooses how the filter is applied. In image editing terms, they can roughly be described as:
@@ -93,10 +93,10 @@ Fog Edit holds the parameters for fog, camera, and background values. Note that 
 * FOG (TRUE/FALSE): enables or disables fog.
 * FOG R/G/B (0 — 255): sets the color of the fog using RGB values.
 * BG R/G/B (0 — 255): sets the color of the background using RGB values. If the field has an opaque sky texture, changing this likely won't result in any visual changes.
-* CAMERA FAR (-5000.00 — ???): controls how far the camera renders
-* CAMERA NEAR (-5000.00 — ???): unclear what this does. Can probably be ignored for the most part, but visuals will break if CAMERA NEAR > CAMERA FAR.
-* FOG FAR (-5000.00 — ???): controls how far away the fog starts to build up in the background
-* FOG NEAR (-5000.00 — ???): controls how far away the fog starts to build up in the foreground. Visuals will break if FOG NEAR > FOG FAR.
+* CAMERA FAR (-5000.00 — 200000.00): controls how far the camera renders
+* CAMERA NEAR (-5000.00 — 200000.00): unclear what exactly this does. Can probably be ignored for the most part, but visuals will break if CAMERA NEAR > CAMERA FAR.
+* FOG FAR (-5000.00 — 200000.00): controls how far away the fog starts to build up in the background
+* FOG NEAR (-5000.00 — 200000.00): controls how far away the fog starts to build up in the foreground. Visuals will break if FOG NEAR > FOG FAR.
 
 ### Ambient Light (Field)
 
@@ -113,8 +113,8 @@ Fog Edit holds the parameters for fog, camera, and background values. Note that 
 
 * Red/Green/Blue (0.00 — 1.00): sets the directional ambient lighting color
 * Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
-* Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
-* PreSet Angle(RR) (20 — 75): unclear what this does. Can probably be ignored.
+* Radius (Point only) (0.00 — 1000.00): seems to set a preset light angle, but doesn't have much effect in practice. Can be ignored.
+* PreSet Angle(RR) (20 — 75): seems to set a preset light angle, but doesn't have much effect in practice. Can be ignored.
 * The right stick can be moved to change the angle of the directional light. This can be ignored most of the time.
 
 ### Ambient Light (Chara)
@@ -134,17 +134,19 @@ Fog Edit holds the parameters for fog, camera, and background values. Note that 
 
 * Red/Green/Blue (0.00 — 1.00): sets the directional ambient lighting color
 * Alpha (0.00 — 1.00): unclear what this does. Can probably be ignored.
-* Radius (Point only) (0.00 — 1000.00): unclear what this does. Can probably be ignored.
-* PreSet Angle(RR) (20 — 75): unclear what this does. Can probably be ignored.
+* Radius (Point only) (0.00 — 1000.00): seems to set a preset light angle, but doesn't have much effect in practice. Can be ignored.
+* PreSet Angle(RR) (20 — 75): seems to set a preset light angle, but doesn't have much effect in practice. Can be ignored.
 * The right stick can be moved to change the angle of the directional light. This can be ignored most of the time.
 * Note that in some fields, results may not show in real time. You will have to reboot the game with the edited field to see the changes.
 * In battle fields, the player ambient lighting changes will not save. In this case, a workaround is to load the battle field as a different field (ex: a dungeon floor), adjust there, save, and then load in this ENV as your desired battle field.
 
 ### Contrast (0.00 — 2.00)
-Changes the contrast of the field. In 99% of cases, you won't need to touch this. By default, most P4 fields have a contrast of 1.00, while most P4G fields have a contrast of 1.05.
+Changes the contrast of the field. In 99% of cases, you won't need to touch this. By default, most P4 fields have a contrast of 1.00, while most P4G fields have a contrast of 1.05. For this mod, I just use the default 1.00 contrast in almost all cases, with maybe one or two exceptions.
 
 ### Blur
-Applies a basic color overlay. Not dissimilar to filter ID, but this is a solid color overlay and the RGBA values can be freely edited. This can be useful in certain fields for increasing the overall light of the environment (or decreasing it, or tinting it, etc.) beyond what the normal filter and ambient lighting settings can do.
+Applies multipass lighting. Not dissimilar to filter ID, but this is a solid color overlay and the RGBA values can be freely edited. This can be useful in certain fields for increasing the overall light of the environment (or decreasing it, or tinting it, etc.) beyond what the normal filter and ambient lighting settings can do.
+
+This is actually the reason why P4G has motion blur, but it seems to be tied to the lighting system, so you can't just remove it without visual consequences in many cases.
 
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/contributions/debugBlur.png)
 
@@ -171,3 +173,8 @@ The current undocumented features that were not listed fall under one of the fol
 * Not understood at this time
 
 **If you find anything new, please make sure to document it!!** Post in the P4 Fog Restoration thread on the Persona Modding discord, leave a comment on the P4 Fog Restoration mod page, or message me directly!
+
+### Hex editing .ENV files
+While I have not experimented with this yet, if you want to try manually editing them using a hex editor, there is a 010 Editor template for .ENV files that was likely written with Persona 3 FES in mind. As a result, it may be missing some functions present in P4G, but the core functionality will likely work as expected.
+
+The template can be [downloaded here](https://github.com/Pioziomgames/010-Editor-Templates/blob/master/atlus_env.bt).
