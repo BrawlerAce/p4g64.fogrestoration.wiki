@@ -7,10 +7,27 @@
 This mod primarily edits the environment files present in P4G. These files control several parameters, such as fog, lighting, visual filters, and more. Much of this mod is possible simply by adjusting several numbers and values, which cuts down on file size and generally makes this mod very stable. **To clear up a common misconception, this also means that this mod does not actually restore any extra visual effects from P4 that were missing in P4G, just the visual aesthetic.**
 
 ## What does this mod currently change?
-My current focus has been on the TV World. To that end, all dungeons from the original P4 have had their visuals changed, as have several key areas in the TV World itself (like the entrance and the Velvet Room).
+My current focus has been on the TV World. To that end, all dungeons from the original P4 have had their visuals changed, as have several key areas in the TV World itself (like the entrance and the Velvet Room). Many fields in Inaba have been edited too.
+
+## What still needs to be done?
+The mod is perfectly usable right now, but for a full playthrough, the following needs to be done:
+* Sunny/clear fields
+* Late summer sunny fields
+* November/December foggy fields
+* Amagi Inn and hot springs
+* Tatsumi Port Island fields
+* School camping trip
+* Police station
+* Thunderstorm fields (P4G)
+* Night time fields (P4G)
+* Beach (P4G)
+* Ski trip (P4G)
+* etc.
+
+If you care about visual consistency, I would recommend disabling all Inaba ENV edits at this time. While the TV World is effectively done, when it comes to Inaba the mod mainly covers rainy and cloudy fields. There are a substantial number of fields still missing, so the visual differences between P4 PS2 (and this mod by extension) and P4G will undoubtedly cause some artstyle clashes.
 
 ## What's planned in the future for this mod?
-The ultimate goal of this mod is to fully restore the original P4 visuals for all fields, leaving not a single field present in the original P4 with its stock P4G look. This includes the Inaba overworld, which is not edited in this mod as of the initial release.
+The ultimate goal of this mod is to fully restore the original P4 visuals for all fields, leaving not a single field present in the original P4 with its stock P4G look. This includes the Inaba overworld, which is in the process of being edited as of the current release.
 
 P4G exclusive fields are a little harder. Obviously, they weren't in the original P4, so there's no reference to work with for those. There's also... actually a lot of those fields. With those, my plan is to try to adapt them as best as I can to fit in with the general look of the original P4. These are however lower priority fields.
 
