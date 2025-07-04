@@ -1,10 +1,12 @@
 # Basic Questions
 
 ## What is this mod?
-[P4 Fog Restoration](https://gamebanana.com/wips/86080) aims to restore the visuals of the original Persona 4 to Persona 4 Golden.
+[P4 Fog Restoration](https://gamebanana.com/wips/86080) aims to restore the visuals of the original Persona 4 to Persona 4 Golden within the limits of P4G's engine.
 
 ## How does this mod work?
 This mod primarily edits the environment files present in P4G. These files control several parameters, such as fog, lighting, visual filters, and more. Much of this mod is possible simply by adjusting several numbers and values, which cuts down on file size and generally makes this mod very stable. **To clear up a common misconception, this also means that this mod does not actually restore any extra visual effects from P4 that were missing in P4G, just the visual aesthetic.**
+
+Recent updates of this mod include replacement textures, either pulled directly from Persona 4 (PS2) or using the source versions of the PS2 textures.
 
 ## What does this mod currently change?
 My current focus has been on the TV World. To that end, all dungeons from the original P4 have had their visuals changed, as have several key areas in the TV World itself (like the entrance and the Velvet Room). Many fields in Inaba have been edited too.
@@ -12,11 +14,9 @@ My current focus has been on the TV World. To that end, all dungeons from the or
 ## What still needs to be done?
 The mod is perfectly usable right now, but for a full playthrough, the following needs to be done:
 * Sunny/clear fields
-* Late summer sunny fields
 * November/December foggy fields
 * Amagi Inn and hot springs
 * Tatsumi Port Island fields
-* School camping trip
 * Police station
 * Thunderstorm fields (P4G)
 * Night time fields (P4G)
@@ -46,7 +46,7 @@ As for the other people who have helped out a lot, you can donate to them here t
 # Additional Questions
 
 ## Wait... Persona 4 and Persona 4 Golden look different?
-Yes! The original Persona 4 has an overall less saturated look to it, but also is more stylized in many areas, especially the dungeons. In contrast, Persona 4 Golden goes for a much more vibrant, clear look overall. This is even more prevalent in the 2020 and 2023 multiplatform releases, as they increase the default contrast setting even further.
+Yes! The original Persona 4 has an overall less saturated look to it, but also is more stylized in many areas, especially with the dungeons but also noticeably in the overworld. In contrast, Persona 4 Golden goes for a much more vibrant, clear look overall. This is even more prevalent in the 2020 and 2023 multiplatform releases, as they increase the default contrast setting even further.
 
 ![](https://raw.githubusercontent.com/BrawlerAce/p4g64.fogrestoration/master/assets/faq/p4_vs_p4g.png)
 
@@ -57,24 +57,22 @@ This is a question with no official answer from ATLUS themselves, but there has 
 
 * Intentional changes to reflect P4G's brighter tone. Said tone is evident as early as the new opening movie, which is much more vibrant and happy than the original. The environments also look more crisp to look at, for lack of a better term, with the higher contrast and colors really popping out compared to P4's more dull look.
 * P4G originally releasing on the Vita. Higher contrast was likely desirable for a portable platform with a small screen like the Vita, and its OLED screen was a highlight that I'm guessing ATLUS wanted to take advantage of for P4G.
-* Visual limitations due to the engine change. The lighting effects in particular do look a little worse with the proprietary P4G engine than with Renderware. Now I don't think this is the whole story, but it explains some smaller visual differences and downgrades.
+* To a smaller extent, visual limitations due to the engine change. The lighting effects in particular do look a little worse with the proprietary P4G engine than with Renderware. Now I don't think this is the whole story, but it explains some smaller visual differences and downgrades.
 
 Again, this is all speculation. None of this is an official answer, and it's likely we'll never truly know the answer(s) to this question unfortunately.
 
 ## Will this mod bring back other P4 assets like textures, visual effects, etc.?
-No. In some cases like the textures, it's just too much work to get them converted over and working properly; just changing the ENVs alone is a lot of work as is with the sheer number of fields that P4 has. Visual effects exclusive to P4 can't really be ported to P4G either due to the sheer technical difficulty of doing that, so this mod will, for the most part, still not look quite as good as P4 itself, although I strive to get it as close as possible.
+No. In some cases like the textures, it's just too much work to get all of them converted over and working properly; just changing the ENVs alone is a lot of work as is with the sheer number of fields that P4 has. (however, recent versions of the mod do have some texture replacements!) Visual effects exclusive to P4 can't really be ported to P4G either due to the sheer technical difficulty of doing that, so this mod will, for the most part, still not look quite as good as P4 itself, although I strive to get it as close as possible.
 
-The only exception is skyboxes; P4 has several unique skyboxes while P4G only has only a few. I plan to add some new skyboxes from P4 to make the P4G fields more visually accurate.
+The main exception is skyboxes; P4 has several unique skyboxes while P4G only has only a few. The modified fields in P4 Fog Restoration currently use custom skyboxes based on the original P4 PS2 textures.
 
 ## Is this mod compatible with other platforms like Vita, Switch, etc?
-As far as I know, yes. Modder [Dexxtrip](https://gamebanana.com/members/2225195) has released [a port of the mod for P4G Vita](https://gamebanana.com/mods/538512), and other people have confirmed the mod works on Switch (hardware).
+As far as I know, partially. The ENV and other file replacements are confirmed to work on both Vita and Switch (hardware), but some files that require code to load (ex: skyboxes) will not work as intended since that code needs to be completely rewritten for different systems.
 
 ## Will this mod be released on (insert platform here)?
 Short answer: Not by me.
 Long answer: My development is focused primarily on the Steam 64-bit release of Persona 4 Golden, as this is the most up to date release of the game with the most modding potential. I don't own P4G on any other platforms, so I am both unfamiliar with how modding works for those other platforms and frankly uninterested in learning said platforms.
 However, there's no reason it can't be ported to other platforms, albeit with some technical limitations in the future that will slightly affect some of the visuals. If someone wants to port this mod over, they can as long as they follow the terms of the mod license ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)).
-
-This mod has currently been ported to [Persona 4 Golden (Vita)](https://gamebanana.com/mods/538512) by Dexxtrip.
 
 ## Are there any visual quirks worth noting? (spoiler warning)
 The process of porting over fields and adjusting them for P4G isn't perfect, and there are technical limitations that can in some cases cause the visuals to deviate slightly from P4. All the notable examples I can think of are listed below. None of these are gamebreaking or terrible to look at to be clear, they're just different in slightly different ways than what would be ideal.
