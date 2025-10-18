@@ -1,0 +1,60 @@
+## Yasogami High
+![Classroom Building (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami1.png)
+![Rooftop (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami2.png)
+![Library (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami3.png)
+![Class 2-2 (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami4.png)
+![Rooftop (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami5.png)
+![Library (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami6.png)
+![Music Room (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami7.png)
+![Drama Room (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami8.png)
+![Class 2-2 (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami9.png)
+![Classroom Building (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami10.png)
+![Library (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami11.png)
+![Rooftop (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Yasogami/P4FR_Yasogami12.png)
+
+## Dojima Residence
+![Outside (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Dojima/P4FR_Dojima1.png)
+![Outside (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Dojima/P4FR_Dojima2.png)
+![Outside (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Dojima/P4FR_Dojima3.png)
+![Outside (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Dojima/P4FR_Dojima4.png)
+
+## Shopping District
+![Shopping District North (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/ShoppingDistrict/P4FR_ShoppingDistrict1.png)
+![Shrine (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/ShoppingDistrict/P4FR_ShoppingDistrict2.png)
+![Shopping District South (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/ShoppingDistrict/P4FR_ShoppingDistrict3.png)
+![Shrine (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/ShoppingDistrict/P4FR_ShoppingDistrict4.png)
+![Shopping District North (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/ShoppingDistrict/P4FR_ShoppingDistrict5.png)
+![Shopping District North (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/ShoppingDistrict/P4FR_ShoppingDistrict6.png)
+![Shrine (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/ShoppingDistrict/P4FR_ShoppingDistrict7.png)
+![Shopping District South (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/ShoppingDistrict/P4FR_ShoppingDistrict8.png)
+![Shopping District North (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/ShoppingDistrict/P4FR_ShoppingDistrict9.png)
+
+## Junes Department Store
+![Entrance (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Junes/P4FR_Junes1.png)
+![Food Court (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Junes/P4FR_Junes2.png)
+![Entrance (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Junes/P4FR_Junes3.png)
+![Food Court (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Junes/P4FR_Junes4.png)
+![Entrance (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Junes/P4FR_Junes5.png)
+![Food Court (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Junes/P4FR_Junes6.png)
+![Entrance (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Junes/P4FR_Junes7.png)
+![Food Court (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Junes/P4FR_Junes8.png)
+
+## Samegawa Floodplain
+![Floodplain (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Samegawa/P4FR_Samegawa1.png)
+![Riverbank (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Samegawa/P4FR_Samegawa2.png)
+![Floodplain (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Samegawa/P4FR_Samegawa3.png)
+![Floodplain (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Samegawa/P4FR_Samegawa4.png)
+![Floodplain (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Samegawa/P4FR_Samegawa5.png)
+![Riverbank (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Samegawa/P4FR_Samegawa6.png)
+
+## Miscellaneous
+![Hill (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc1.png)
+![Okina City (cloudy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc2.png)
+![Inaba (rainy)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc3.png)
+![Hill (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc4.png)
+![School Zone (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc5.png)
+![Okina City (sunset)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc6.png)
+![Hill (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc7.png)
+![Hospital (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc8.png)
+![Train Station (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc9.png)
+![School Zone (sunny)](https://github.com/BrawlerAce/p4g64.fogrestoration/blob/master/assets/comparison/overworld/Misc/P4FR_Misc10.png)
